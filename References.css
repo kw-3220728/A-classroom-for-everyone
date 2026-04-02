@@ -1,0 +1,27 @@
+.logo {
+    display: block;
+    margin:auto;
+    width:50%;
+}
+.title {
+    text-align: center;
+}
+.table {
+    display:flex;
+    justify-content: center;
+}
+.Cover {
+  border: 5px solid black;
+  border-collapse: collapse;
+}
+.Cover-Page {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+.heading {
+    text-align: center;
+}
+.references {
+    padding-left: 36px;
+    text-indent: -36px;
+}
